@@ -1,0 +1,22 @@
+{
+  "name": "restapi",
+  "version": "1.0.0",
+  "description": "simple_api",
+  "license": "ISC",
+  "author": "thope",
+  "type": "commonjs",
+  "main": "src/server.js",
+ "scripts": {
+    "start": "node src/server",
+    "dev": "nodemon src/server"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.7.0"
+  }
+}
